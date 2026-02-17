@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Premium Burger In Karachi</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+        integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+        integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
+</head>
+
+<body>
+    <!-- NavBar -->
+
+    <div class="navbar">
+        <div class="logo">
+            <img src="./images/logo.png" alt="logo">
+        </div>
+        <div class="btn">
+            <button><i class="ri-map-pin-line"></i> Change Location</button>
+            <button><i class="ri-phone-fill"></i>021111432532</button>
+            <button><i class="ri-shopping-cart-2-fill"></i></button>
+        </div>
+    </div>
+    <!-- Navbar end -->
+
+    <!-- slider -->
+    <div class="main-carousel" data-flickity='{ "cellAlign": "left", "contain": true }'>
+        <div class="carousel-cell" style="background-image: url('./images/slider1.jpg');"></div>
+        <div class="carousel-cell" style="background-image: url('./images/slider2.jpg');"></div>
+        <div class="carousel-cell" style="background-image: url('./images/slider3.jpg');"></div>
+        <div class="carousel-cell" style="background-image: url('./images/slider4.jpg');"></div>
+        <div class="carousel-cell" style="background-image: url('./images/slider5.jpg');"></div>
+    </div>
+
+    <!-- slider end -->
+
+    <!-- items -->
+
+    <div class="items">
+
+        <ul>
+            <i class="ri-arrow-left-s-fill"></i>
+            <li>Value Meal BoxDelivery Exculsive</li>
+            <li>Super Savor DealDelivery Exclusive</li>
+            <li>Share The Goodness</li>
+            <li>Sliders Party In A Box</li>
+            <li>Mighty Combos</li>
+            <li>Family Combos</li>
+            <li>Beef Burgers</li>
+            <li>Premium Burgers</li>
+            <li>Crispy Breast Fillet Burgers</li>
+            <li>Crispy Chicken Burgers</li>
+            <i class="ri-arrow-right-s-fill"></i>
+            <!-- <li></li> -->
+        </ul>
+    </div>
+
+    <!-- items end -->
+
+    <!-- searchbox -->
+
+    <div class="search-box">
+        <input type="text" placeholder="Search your favorite meal here...">
+        <button><i class="ri-arrow-right-circle-fill"></i></button>
+    </div>
+
+    <!-- searchbox end -->
+
+    <!-- card -->
+
+    <section class="popular-items">
+        <h1 id="product-heading"><i class="ri-fire-fill"></i> Popular Items</h1>
+        <h4 id="product-subheading">Most ordered right now</h4>
+
+        <div class="cards">
+            <div class="card">
+                <div class="card-banner"><img src="./images/Chick-n'-Crisp.jpg" alt="burger"></div>
+                <div class="card-text">
+                    <h3>Chick n' Crisp</h3>
+                    <button>Rs. 799</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-banner"><img src="./images/Jalapeno-Spark.jpg" alt="burger"></div>
+                <div class="card-text">
+                    <h3>Chick n' Crisp Jalapeno Spark</h3>
+                    <button>Rs. 849</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-banner"><img src="./images/Wild-Fries.jpg" alt="burger"></div>
+                <div class="card-text">
+                    <h3>Wild Fries</h3>
+                    <button>Rs. 499</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-banner"><img src="./images/Zesty-BBQ-Fries.jpg" alt="burger"></div>
+                <div class="card-text">
+                    <h3>Zesty BBQ Fries</h3>
+                    <button>Rs. 499</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- card end -->
+
+    <!-- contact -->
+
+    <section class="form-section">
+        <div class="form-container">
+            <h1 class="contact-heading">Checkout</h1>
+            <h4 class="contact-heading">This is a Delivery Order <i class="ri-takeaway-fill"></i></h4>
+            <h4 class="contact-heading">Just a last step, please enter your details:</h4>
+
+            <form>
+                <div class="form-group">
+                    <label for="title">Title</label>
+                    <input type="text" id="title" placeholder="Title">
+                </div>
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Full Name" required>
+                </div>
+                <div class="form-group">
+                    <label for="mobile">Mobile Number</label>
+                    <input type="number" id="mobile" placeholder="03xx-xxxxxxx" required>
+                </div>
+                <div class="form-group">
+                    <label for="alt-mobile">Alternate Mobile Number</label>
+                    <input type="number" id="alt-mobile" placeholder="03xx-xxxxxxx">
+                </div>
+                <div class="form-group">
+                    <label for="address">Delivery Address</label>
+                    <input type="text" id="address" placeholder="Enter your complete address" required>
+                </div>
+                <div class="form-group">
+                    <label for="landmark">Nearest Landmark</label>
+                    <input type="text" id="landmark" placeholder="Any famous place nearby">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email">
+                </div>
+                <div class="form-group">
+                    <label for="instructions">Delivery Instructions</label>
+                    <input type="text" id="instructions" placeholder="Delivery Instructions">
+                </div>
+
+                <button type="submit">Place Order</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- contact end -->
+
+    <!-- footer -->
+
+    <footer>
+
+        <div class="footer-section">
+            <h1>Burger O’Clock - Order the Best Premium Burgers in Karachi</h1>
+            <p>Welcome to Burger O Clock, your go-to destination for the best premium burgers in Karachi. Whether
+                you
+                are craving a classic beef burger or something more indulgent like our signature grilled chicken
+                burger,
+                we have got you covered. Our range of mouthwatering burgers is made with high-quality ingredients to
+                ensure every bite delivers flavor and satisfaction.
+            </p>
+        </div>
+
+        <div class="footer-section">
+            <h1>Quick Links</h1>
+            <p>Home</p>
+            <p>Items</p>
+            <p>Contact</p>
+        </div>
+
+        <div class="footer-section">
+            <h1>Social Links</h1>
+            <p>Whatsapp</p>
+            <p>Facebook</p>
+            <p>Instagram</p>
+        </div>
+
+    </footer>
+
+    <!-- footer end -->
+
+    <!-- JavaScript -->
+    <script src="https://unpkg.com/flickity@2/dist/flickity.pkgd.min.js"></script>
+</body>
+
+</html>
